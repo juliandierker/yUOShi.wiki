@@ -1,2 +1,4 @@
-# Styleguide Workspace
-[Workspace-BackButton](https://github.com/juliandierker/yUOShi/wiki/StyleGuide)
+# Styleguide: Workspace
+
+## Window-Types
+[Input-Window](https://github.com/juliandierker/yUOShi/wiki/StyleGuide)
