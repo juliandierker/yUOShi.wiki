@@ -1,2 +1,2 @@
-Welcome to the yUOShi wiki!
+Das hier ist das yUOShi-Wiki! 
 
