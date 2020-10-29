@@ -1,5 +1,6 @@
 # yUOShi-Wiki
 [Home](https://github.com/juliandierker/yUOShi/wiki)
+## 💾 Code
 ## 👨‍🎨 Design
 ### General Guidelines
 ### Workspace Guidelines
