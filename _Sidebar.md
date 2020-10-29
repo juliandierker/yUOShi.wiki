@@ -4,6 +4,6 @@
 ### General Guidelines
 ### Workspace Guidelines
 * [Window-Types](https://github.com/juliandierker/yUOShi/wiki/WindowTypes)
-* Quick-Access-Buttons
-* Navigation-Buttons
-* Navigation-Interface
+* [Quick-Access-Buttons](https://github.com/juliandierker/yUOShi/wiki/Quick-Access-Buttons)
+* [Navigation-Buttons](https://github.com/juliandierker/yUOShi/wiki/Navigation-Buttons)
+* [Navigation-Interface](https://github.com/juliandierker/yUOShi/wiki/Navigation-Interface)
