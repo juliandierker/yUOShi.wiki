@@ -40,6 +40,74 @@ color: #000000;
 opacity: 1;
 ```
 
+**Zwei Textfelder:**
+
+TextfeldLinks:
+```CSS
+/* Layout Properties */
+top: 222px;
+left: 280px;
+width: 502px;
+height: 514px;
+/* UI Properties */
+text-align: left;
+font: normal normal normal 18px/22px Lato;
+letter-spacing: 0px;
+color: #000000;
+opacity: 1;
+```
+
+TextfeldRechts:
+```CSS
+/* Layout Properties */
+top: 222px;
+left: 896px;
+width: 502px;
+height: 514px;
+/* UI Properties */
+text-align: left;
+font: normal normal normal 18px/22px Lato;
+letter-spacing: 0px;
+color: #000000;
+opacity: 1;
+```
+
+**Seiteninfo:**
+```CSS
+/* Layout Properties */
+top: 778px;
+left: 792px;
+width: 94px;
+height: 22px;
+/* UI Properties */
+text-align: left;
+font: italic normal normal 18px/22px Lato;
+letter-spacing: 0px;
+color: #000000;
+opacity: 1;
+```
+
+**Seitentrenner:**
+
+[SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Window-Types/InputWindow/Seitentrenner.svg)
+
+```CSS
+/* Layout Properties */
+top: 270px;
+left: 837px;
+width: 4px;
+height: 425px;
+```
+
+**Zwei Quick-Access-Buttons (NotesButton und ArchiveButton):**
+
+Siehe Dokumentation von [NotesButton und ArchiveButton](https://github.com/juliandierker/yUOShi/wiki/Quick-Access-Buttons)
+
+
+**Zwei Navigation Buttons (Input-Back&Forward-Button):**
+
+Siehe Dokumentation von [Input-Back&Forward-Button](https://github.com/juliandierker/yUOShi/wiki/Navigation-Buttons)
+
 ## TaskWindows
 
 ## QuestWindows
