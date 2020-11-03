@@ -197,7 +197,19 @@ opacity: 1;
 
 _Hintergrund & Icon_
 
+Icon
+
 [Aufklappicon_SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/Aufklapicon_Normalzustand_black.svg)
+
+```CSS
+/* Layout Properties */
+top: 320px;
+left: 1697px;
+width: 21px;
+height: 14px;
+```
+
+Hintergrund
 
 ```CSS
 /* Layout Properties */
@@ -205,7 +217,6 @@ top: 297px;
 left: 1520px;
 width: 208px;
 height: 60px;
-transform: matrix(-1, 0, 0, -1, 0, 0);
 
 /* UI Properties */
 background: #FFFFFF 0% 0% no-repeat padding-box;
@@ -233,8 +244,19 @@ opacity: 1;
 
 _Hintergrund & Icon_
 
+Icon
+
 [Aufklappicon_SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/Aufklapicon_Normalzustand_white.svg)
 
+```CSS
+/* Layout Properties */
+top: 320px;
+left: 1839px;
+width: 21px;
+height: 14px;
+```
+
+Hintergrund 
 
 ```CSS
 /* Layout Properties */
@@ -242,7 +264,6 @@ top: 297px;
 left: 1520px;
 width: 350px;
 height: 60px;
-transform: matrix(-1, 0, 0, -1, 0, 0);
 
 /* UI Properties */
 background: #6A96E2 0% 0% no-repeat padding-box;
@@ -270,6 +291,99 @@ opacity: 1;
 
 ![](https://user-images.githubusercontent.com/18196954/98008301-adcc3880-1df4-11eb-97ce-3588d01e58ab.gif)
 
+**_Normalzustand_**
+
+_Hintergrund & Icon_
+
+Icon
+
+[Schloss-Icon_SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/lock-locked_Normalzustand.svg)
+
+```CSS
+/* Layout Properties */
+top: 601px;
+left: 1697px;
+width: 21px;
+height: 28px;
+```
+
+Hintergrund
+
+```CSS
+/* Layout Properties */
+top: 585px;
+left: 1520px;
+width: 208px;
+height: 60px;
+
+/* UI Properties */
+background: #FFFFFF 0% 0% no-repeat padding-box;
+box-shadow: 0px 2px 4px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+_Schrift_
+```CSS
+/* Layout Properties */
+top: 604px;
+left: 1530px;
+width: 49px;
+height: 22px;
+
+/* UI Properties */
+text-align: left;
+font: normal normal bold 18px/22px Lato;
+letter-spacing: 0px;
+color: #000000;
+opacity: 1;
+```
+**_HoverZustand_**
+
+_Hintergrund & Icon_
+
+Icon
+
+[Aufklappicon_SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/lock-locked_Hoverzustand.svg)
+
+```CSS
+/* Layout Properties */
+top: 599px;
+left: 1694px;
+width: 27px;
+height: 32px;
+transform: matrix(0.97, -0.26, 0.26, 0.97, 0, 0);
+```
+
+Hintergrund 
+
+```CSS
+/* Layout Properties */
+top: 585px;
+left: 1520px;
+width: 208px;
+height: 60px;
+
+/* UI Properties */
+background: #6A96E2 0% 0% no-repeat padding-box;
+box-shadow: 0px 2px 8px #00000029;
+opacity: 1;
+```
+
+_Schrift_
+```CSS
+top: 604px;
+left: 1530px;
+width: 49px;
+height: 22px;
+
+/* UI Properties */
+text-align: left;
+font: normal normal bold 18px/22px Lato;
+letter-spacing: 0px;
+color: #FFFFFF;
+opacity: 1;
+```
 ## Input- und Aufgabenblöcke
 
 ![](https://user-images.githubusercontent.com/18196954/98011586-59c35300-1df8-11eb-859c-ca2dc8274ac0.png)
