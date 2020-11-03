@@ -316,6 +316,7 @@ height: 81px;
 **3. Memo-Aufgabe:**
 
 Memory-Karte
+
 [SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Window-Types/AufgabenWindow/Memory-Karte.svg)
 
 Layout Properties der ersten Karte im Mockup:
@@ -350,6 +351,7 @@ Die Quest hat eine Übersicht, von welcher der User sich Fallbeispiele zum bearb
 - Drei [Quick-Access-Buttons](https://github.com/juliandierker/yUOShi/wiki/Quick-Access-Buttons) (PupilButton, NotesButton und HelpButton)
 
 **HeaderHintergrund:**
+
 [SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Window-Types/QuestWindow/QuestHeaderHintergrund.svg)
 ```CSS
 /* Layout Properties */
@@ -360,6 +362,7 @@ height: 94px;
 ```
 
 **QuestHintergrund:**
+
 [SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Window-Types/QuestWindow/QuestHintergrund.svg)
 ```CSS
 /* Layout Properties */
@@ -406,6 +409,7 @@ color: #FFFFFF;
 ```
 
 Fallbeispiel-/Personenauswahl
+
 [Dummy-SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Window-Types/QuestWindow/Dummy-Fallbeispielperson.svg)
 
 Text unter jeder Fallbeispielperson
