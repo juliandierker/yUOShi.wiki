@@ -4,6 +4,9 @@ Das NavigationInterface ist die Oberfläche im Workspace, die ein schnelles Navi
 ![](https://user-images.githubusercontent.com/18196954/98006399-7c526d80-1df2-11eb-8067-0ee1082bfaa7.gif)
 
 ## Header
+
+![](https://user-images.githubusercontent.com/18196954/98010901-8b87ea00-1df7-11eb-9856-0a934ea2679b.png)
+
 **HeaderHintergrund:**
 
 [SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/HeaderHintergrund.svg)
@@ -37,7 +40,9 @@ color: #FFFFFF;
 opacity: 1;
 ```
 
-## Body
+## Body 
+
+![](https://user-images.githubusercontent.com/18196954/98011111-beca7900-1df7-11eb-807c-729984a886f8.png)
 
 **BodyHintergrund:**
 
@@ -58,6 +63,8 @@ opacity: 1;
 ```
 
 **PunkteHintergrund:**
+
+![](https://user-images.githubusercontent.com/18196954/98011105-bd994c00-1df7-11eb-9c0a-e1b42ff7139c.png)
 
 [SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/PunkteHintergrund.svg)
 
@@ -100,6 +107,7 @@ top: 802px;
 left: 1559px;
 width: 124px;
 height: 17px;
+
 /* UI Properties */
 text-align: left;
 font: normal normal normal 14px/17px Lato;
@@ -114,9 +122,149 @@ opacity: 1;
 
 ![](https://user-images.githubusercontent.com/18196954/98007444-b112f480-1df3-11eb-8ade-ea2e0521cc4f.gif)
 
+**_Normalzustand_**
+
+_Hintergrund_
+```CSS
+/* Layout Properties */
+top: 225px;
+left: 1520px;
+width: 208px;
+height: 60px;
+transform: matrix(-1, 0, 0, -1, 0, 0);
+
+/* UI Properties */
+background: #FFFFFF 0% 0% no-repeat padding-box;
+box-shadow: 0px 2px 4px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+_Schrift_
+```CSS
+/* Layout Properties */
+top: 244px;
+left: 1530px;
+width: 40px;
+height: 22px;
+
+/* UI Properties */
+text-align: left;
+font: normal normal bold 18px/22px Lato;
+letter-spacing: 0px;
+color: #000000;
+opacity: 1;
+```
+**_HoverZustand_**
+
+_Hintergrund_
+```CSS
+/* Layout Properties */
+top: 225px;
+left: 1520px;
+width: 208px;
+height: 60px;
+transform: matrix(-1, 0, 0, -1, 0, 0);
+
+/* UI Properties */
+background: #6A96E2 0% 0% no-repeat padding-box;
+box-shadow: 0px 2px 4px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+_Schrift_
+```CSS
+/* Layout Properties */
+top: 244px;
+left: 1530px;
+width: 40px;
+height: 22px;
+
+/* UI Properties */
+text-align: left;
+font: normal normal bold 18px/22px Lato;
+letter-spacing: 0px;
+color: #FFFFFF;
+opacity: 1;
+```
+
 **Station:**
 
 ![](https://user-images.githubusercontent.com/18196954/98008002-54640980-1df4-11eb-9d58-1e8161f5f050.gif)
+
+**_Normalzustand_**
+
+_Hintergrund & Icon_
+
+[Aufklappicon_SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/Aufklapicon_Normalzustand_black.svg)
+
+```CSS
+/* Layout Properties */
+top: 297px;
+left: 1520px;
+width: 208px;
+height: 60px;
+transform: matrix(-1, 0, 0, -1, 0, 0);
+
+/* UI Properties */
+background: #FFFFFF 0% 0% no-repeat padding-box;
+box-shadow: 0px 2px 4px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+_Schrift_
+```CSS
+/* Layout Properties */
+top: 316px;
+left: 1530px;
+width: 152px;
+height: 22px;
+
+/* UI Properties */
+text-align: left;
+font: normal normal bold 18px/22px Lato;
+letter-spacing: 0px;
+color: #000000;
+opacity: 1;
+```
+**_HoverZustand_**
+
+_Hintergrund & Icon_
+
+[Aufklappicon_SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/Aufklapicon_Normalzustand_white.svg)
+
+
+```CSS
+/* Layout Properties */
+top: 297px;
+left: 1520px;
+width: 350px;
+height: 60px;
+transform: matrix(-1, 0, 0, -1, 0, 0);
+
+/* UI Properties */
+background: #6A96E2 0% 0% no-repeat padding-box;
+box-shadow: 0px 2px 4px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+_Schrift_
+```CSS
+top: 316px;
+left: 1530px;
+width: 152px;
+height: 22px;
+
+/* UI Properties */
+text-align: left;
+font: normal normal bold 18px/22px Lato;
+letter-spacing: 0px;
+color: #FFFFFF;
+opacity: 1;
+```
 
 **Quest:**
 
@@ -124,3 +272,5 @@ opacity: 1;
 
 ## Input- und Aufgabenblöcke
 
+![](https://user-images.githubusercontent.com/18196954/98011586-59c35300-1df8-11eb-859c-ca2dc8274ac0.png)
+![](https://user-images.githubusercontent.com/18196954/98011589-5a5be980-1df8-11eb-8296-a83b05ae9093.png)
