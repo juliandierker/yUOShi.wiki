@@ -1,9 +1,126 @@
 ### Was ist das NavigationInterface?
-Das NavigationInterface ist eine Oberfläche im Workspace, die ein schnelles Navigieren zwischen Inhalten ermöglicht.
+Das NavigationInterface ist die Oberfläche im Workspace, die ein schnelles Navigieren zwischen Inhalten ermöglicht.
+
+![](https://user-images.githubusercontent.com/18196954/98006399-7c526d80-1df2-11eb-8067-0ee1082bfaa7.gif)
 
 ## Header
+**HeaderHintergrund:**
+
+[SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/HeaderHintergrund.svg)
+
+```CSS
+/* Layout Properties */
+top: 114px;
+left: 1503px;
+width: 241px;
+height: 70px;
+
+/* UI Properties */
+background: #6A96E2 0% 0% no-repeat padding-box;
+box-shadow: 0px 2px 4px #00000029;
+opacity: 1;
+```
+**HeaderLevelname:**
+
+```CSS
+/* Layout Properties */
+top: 132px;
+left: 1551px;
+width: 144px;
+height: 34px;
+
+/* UI Properties */
+text-align: left;
+font: normal normal 900 28px/34px Lato;
+letter-spacing: 0px;
+color: #FFFFFF;
+opacity: 1;
+```
 
 ## Body
 
+**BodyHintergrund:**
+
+[SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/BodyHintergrund.svg)
+
+```CSS
+/* Layout Properties */
+top: 204px;
+left: 1503px;
+width: 241px;
+height: 646px;
+
+/* UI Properties */
+background: #F6F6F5 0% 0% no-repeat padding-box;
+box-shadow: 0px 1px 2px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+**PunkteHintergrund:**
+
+[SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/PunkteHintergrund.svg)
+
+```CSS
+/* Layout Properties */
+top: 756px;
+left: 1530px;
+width: 183px;
+height: 74px;
+
+/* UI Properties */
+background: #6A96E2 0% 0% no-repeat padding-box;
+box-shadow: 0px 2px 4px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+**PunkteAnzeige:**
+
+Punkte
+
+```CSS
+/* Layout Properties */
+top: 768px;
+left: 1575px;
+width: 92px;
+height: 34px;
+/* UI Properties */
+text-align: left;
+font: normal normal 900 28px/34px Lato;
+letter-spacing: 0px;
+color: #FFFFFF;
+opacity: 1;
+```
+
+"Gesammelte Punkte"
+
+```CSS
+/* Layout Properties */
+top: 802px;
+left: 1559px;
+width: 124px;
+height: 17px;
+/* UI Properties */
+text-align: left;
+font: normal normal normal 14px/17px Lato;
+letter-spacing: 0px;
+color: #FFFFFF;
+opacity: 1;
+```
+
 ## Station-Interface
+
+**Intro:**
+
+![](https://user-images.githubusercontent.com/18196954/98007444-b112f480-1df3-11eb-8ade-ea2e0521cc4f.gif)
+
+**Station:**
+
+![](https://user-images.githubusercontent.com/18196954/98008002-54640980-1df4-11eb-9d58-1e8161f5f050.gif)
+
+**Quest:**
+
+![](https://user-images.githubusercontent.com/18196954/98008301-adcc3880-1df4-11eb-97ce-3588d01e58ab.gif)
+
+## Input- und Aufgabenblöcke
 
