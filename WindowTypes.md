@@ -113,6 +113,8 @@ Siehe Dokumentation von [NotesButton und ArchiveButton](https://github.com/julia
 
 Siehe Dokumentation von [Input-Back&Forward-Button](https://github.com/juliandierker/yUOShi/wiki/Navigation-Buttons)
 
+***
+
 ## AufgabenWindows
 
 ![](https://user-images.githubusercontent.com/18196954/97974956-a4c57200-1dc8-11eb-85f7-00a64efa12e0.png)
@@ -331,6 +333,7 @@ height: 172px;
 
 Siehe Dokumentation von [NotesButton und HelpButton](https://github.com/juliandierker/yUOShi/wiki/Quick-Access-Buttons)
 
+***
 
 ## QuestWindows
 ![](https://user-images.githubusercontent.com/18196954/97983982-61720000-1dd6-11eb-80f4-28066cada2ab.png)![](https://user-images.githubusercontent.com/18196954/97983980-60d96980-1dd6-11eb-955e-6973d31150cd.png)![](https://user-images.githubusercontent.com/18196954/97983977-6040d300-1dd6-11eb-9b4d-6399da440ff7.png) ![](https://user-images.githubusercontent.com/18196954/97983973-5f0fa600-1dd6-11eb-8bde-f9d84e76fecf.png)
@@ -474,6 +477,7 @@ letter-spacing: 0px;
 color: #000000;
 opacity: 1;
 ```
+***
 
 # SpecialWindowTypes
 ## Maslow-Window
