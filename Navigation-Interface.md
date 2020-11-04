@@ -388,3 +388,30 @@ opacity: 1;
 
 ![](https://user-images.githubusercontent.com/18196954/98011586-59c35300-1df8-11eb-859c-ca2dc8274ac0.png)
 ![](https://user-images.githubusercontent.com/18196954/98011589-5a5be980-1df8-11eb-8296-a83b05ae9093.png)
+
+[Input-/Aufgabenblock SVG](https://myshare.uos.de/lib/74956b20-76c5-47be-acbe-56b2365be211/file/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Interface/InputBox.svg)
+
+_Inputs oder Aufgabe (Beschriftung des Blocks)_
+
+```CSS
+/* UI Properties */
+text-align: center;
+font: normal normal 900 12px/15px Lato;
+letter-spacing: 0px;
+color: #FFFFFF;
+opacity: 1;
+```
+
+_Name des Inputs / der Aufgabe_
+
+```CSS
+/* UI Properties */
+text-align: center;
+font: normal normal bold 14px/17px Lato;
+letter-spacing: 0px;
+color: #000000;
+opacity: 1;
+```
+
+Beide Beschriftungen sind im Beziehung zum Block zentriert.
+
