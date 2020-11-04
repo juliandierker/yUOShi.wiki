@@ -239,9 +239,109 @@ opacity: 1;
 
 ![](https://user-images.githubusercontent.com/18196954/98126770-3d85eb80-1eb6-11eb-8901-d5f81eb04feb.gif)
 
+[SVG-Paket](https://myshare.uos.de/library/74956b20-76c5-47be-acbe-56b2365be211/yUOShi/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Buttons/OverviewButton)
+
+"Übersicht"
+```CSS
+/* UI Properties */
+text-align: left;
+font: normal normal 900 28px/34px Lato;
+letter-spacing: 0px;
+color: #000000;
+opacity: 1;
+```
+
+Knopfhintergrund-Normalzustand
+```CSS
+/* Layout Properties */
+width: 339px;
+height: 47px;
+
+/* UI Properties */
+background: #F6F6F5 0% 0% no-repeat padding-box;
+box-shadow: 0px 1px 2px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+Knopfhintergrund-Hoverzustand
+```CSS
+/* Layout Properties */
+width: 339px;
+height: 47px;
+
+/* UI Properties */
+background: #6A96E2 0% 0% no-repeat padding-box;
+box-shadow: 0px 1px 2px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+Icon
+
+```CSS
+/* Layout Properties */
+width: 28px;
+height: 18px;
+
+/* UI Properties */
+background: #FFFFFF 0% 0% no-repeat padding-box;
+opacity: 1;
+```
+
 ## CompleteButton
 
 ![](https://user-images.githubusercontent.com/18196954/98126762-3bbc2800-1eb6-11eb-99e4-28f8a58c3557.gif)
+
+[SVG-Paket](https://myshare.uos.de/library/74956b20-76c5-47be-acbe-56b2365be211/yUOShi/05%20Design/06_Guidelines/Workspace/SVGs/Navigation-Buttons/CompleteButton)
+
+"Level beenden"
+```CSS
+/* UI Properties */
+text-align: left;
+font: normal normal 900 28px/34px Lato;
+letter-spacing: 0px;
+color: #000000;
+opacity: 1;
+```
+
+Knopfhintergrund-Normalzustand
+```CSS
+/* Layout Properties */
+width: 241px;
+height: 47px;
+
+/* UI Properties */
+background: #F6F6F5 0% 0% no-repeat padding-box;
+box-shadow: 0px 1px 2px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+Knopfhintergrund-Hoverzustand
+```CSS
+/* Layout Properties */
+width: 241px;
+height: 47px;
+
+/* UI Properties */
+background: #6A96E2 0% 0% no-repeat padding-box;
+box-shadow: 0px 1px 2px #00000029;
+border-radius: 12px;
+opacity: 1;
+```
+
+Icon
+
+```CSS
+/* Layout Properties */
+width: 21px;
+height: 28px;
+
+/* UI Properties */
+background: #FFFFFF 0% 0% no-repeat padding-box;
+opacity: 1;
+```
 
 #  Special NavigationButtons
 
