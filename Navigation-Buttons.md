@@ -234,6 +234,7 @@ background: #FFFFFF 0% 0% no-repeat padding-box;
 opacity: 1;
 ```
 
+***
 
 ## OverviewButton
 
@@ -289,6 +290,8 @@ background: #FFFFFF 0% 0% no-repeat padding-box;
 opacity: 1;
 ```
 
+***
+
 ## CompleteButton
 
 ![](https://user-images.githubusercontent.com/18196954/98126762-3bbc2800-1eb6-11eb-99e4-28f8a58c3557.gif)
@@ -342,6 +345,8 @@ height: 28px;
 background: #FFFFFF 0% 0% no-repeat padding-box;
 opacity: 1;
 ```
+
+***
 
 #  Special NavigationButtons
 
