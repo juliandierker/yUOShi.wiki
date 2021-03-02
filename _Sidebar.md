@@ -1,9 +1,9 @@
 # yUOShi-Wiki
 [Home](https://github.com/juliandierker/yUOShi/wiki)
 ## 👨‍🎨 Design
-### Aktuelle Mockups
+### Current Mockups
 ### General Guidelines
-### Workspace Guidelines
+### Workspace Guidelines (
 * [Workspace-Overview](https://github.com/juliandierker/yUOShi/wiki/Workspace-Overview)
 * [Window-Types](https://github.com/juliandierker/yUOShi/wiki/WindowTypes)
 * [Quick-Access-Buttons](https://github.com/juliandierker/yUOShi/wiki/Quick-Access-Buttons)
