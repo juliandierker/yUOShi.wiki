@@ -3,8 +3,8 @@
 ## 👨‍🎨 Design
 ### Current Mockups
 * [Global Mockup](https://github.com/juliandierker/yUOShi/wiki/Global-Mockup)
-* [Punkte-Animations](https://github.com/juliandierker/yUOShi/wiki/Punkte-Animations)
-* [Testung-Mockups](https://github.com/juliandierker/yUOShi/wiki/Testung-Mockups)
+* [Punkte Animations](https://github.com/juliandierker/yUOShi/wiki/Punkte-Animations)
+* [Testung Mockups](https://github.com/juliandierker/yUOShi/wiki/Testung-Mockups)
 ### General Guidelines
 * [Farbe und Schrift](https://github.com/juliandierker/yUOShi/wiki/Farbe-und-Schrift)
 * [Personenerstellung](https://github.com/juliandierker/yUOShi/wiki/Personenerstellung)
