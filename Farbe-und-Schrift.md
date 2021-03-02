@@ -1,1 +1,1 @@
-.
+https://github.com/juliandierker/yUOShi/files/6068801/Farbe.Schrift_GuidelineV3.pdf
