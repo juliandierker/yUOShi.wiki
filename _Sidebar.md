@@ -2,10 +2,9 @@
 [Home](https://github.com/juliandierker/yUOShi/wiki)
 ## 👨‍🎨 Design
 ### Current Mockups
+* [Global Mockup](https://github.com/juliandierker/yUOShi/wiki/Workspace-Overview)
+* [Punkte-Animations](https://github.com/juliandierker/yUOShi/wiki/Workspace-Overview)
+* [Testung-Mockups](https://github.com/juliandierker/yUOShi/wiki/Workspace-Overview)
 ### General Guidelines
-### Workspace Guidelines (
-* [Workspace-Overview](https://github.com/juliandierker/yUOShi/wiki/Workspace-Overview)
-* [Window-Types](https://github.com/juliandierker/yUOShi/wiki/WindowTypes)
-* [Quick-Access-Buttons](https://github.com/juliandierker/yUOShi/wiki/Quick-Access-Buttons)
-* [Navigation-Buttons](https://github.com/juliandierker/yUOShi/wiki/Navigation-Buttons)
-* [Navigation-Interface](https://github.com/juliandierker/yUOShi/wiki/Navigation-Interface)
+* [Farbe und Schrift](https://github.com/juliandierker/yUOShi/wiki/Workspace-Overview)
+* [Personenerstellung](https://github.com/juliandierker/yUOShi/wiki/Workspace-Overview)
