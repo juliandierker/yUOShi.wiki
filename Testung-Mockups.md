@@ -2,4 +2,4 @@
 
 _Interaktiver Durchgang für die Testung_
 
-[**Link zum interaktiven klickbaren Mockup**](https://xd.adobe.com/view/290c202f-eaf3-4d3b-bcae-58742e206482-7c5f/?fullscreen&hints=off)
+[**Link zum interaktiven klickbaren Mockup**](https://xd.adobe.com/view/0fe3a746-78f5-497f-a5c8-297ffe5dc535-5ab0/?fullscreen&hints=off)
