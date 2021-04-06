@@ -2,7 +2,7 @@
 
 _Das "Sammel-Mockup". In diesem Mockup werden alle Ideen und Konzepte vereint. Dieses Mockup ist stetig im Wachstum und beinhaltet zum jetzigen Zeitpunkt den gesamten Workspace, das Startinterface sowie Rangliste und Zertifikatübersicht.(Stand: 02.02.2021)_
 
-[**Link zum interaktiven klickbaren Mockup**](https://xd.adobe.com/view/29bf30ac-2048-4ee8-816c-2bdcff195d7c-7cec/?fullscreen&hints=off)
+[**Link zum interaktiven klickbaren Mockup**](https://xd.adobe.com/view/29bf30ac-2048-4ee8-816c-2bdcff195d7c-7cec/?fullscreen)
 
 
 [**Link zur Entwickler-Ansicht des Mockups**](https://xd.adobe.com/view/29bf30ac-2048-4ee8-816c-2bdcff195d7c-7cec/)
