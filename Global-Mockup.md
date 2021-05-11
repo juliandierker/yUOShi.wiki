@@ -1,6 +1,6 @@
 ### Inhalt des Mockup:
 
-_Das "Sammel-Mockup". In diesem Mockup werden alle Ideen und Konzepte vereint. Dieses Mockup ist stetig im Wachstum. (Stand: 22.04.2021)_
+_Das "Sammel-Mockup". In diesem Mockup werden alle Ideen und Konzepte vereint. Dieses Mockup ist stetig im Wachstum. (Stand: 11.05.2021)_
 
 [**Link zum interaktiven klickbaren Mockup**](https://xd.adobe.com/view/ca90a47d-896b-4979-9ec0-47fadc51444f-9fc3/?fullscreen&hints=off)
 
