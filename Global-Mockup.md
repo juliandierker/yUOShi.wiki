@@ -2,7 +2,7 @@
 
 _Das "Sammel-Mockup". In diesem Mockup werden alle Ideen und Konzepte vereint. Dieses Mockup ist stetig im Wachstum. (Stand: 13.08.2021)_
 
-[**Link zum interaktiven klickbaren Mockup**]https://xd.adobe.com/view/edf63f33-f242-4403-b14b-af05af35127a-b8a5/?fullscreen&hints=off)
+[**Link zum interaktiven klickbaren Mockup**](https://xd.adobe.com/view/edf63f33-f242-4403-b14b-af05af35127a-b8a5/?fullscreen&hints=off)
 
 
 [**Link zur Entwickler-Ansicht des Mockups**](https://xd.adobe.com/view/edf63f33-f242-4403-b14b-af05af35127a-b8a5/)
