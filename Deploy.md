@@ -1,1 +1,1 @@
-* Erreichen der ```vm620.rz.uos.de``` durch `ssh -l jdierker vm620.rz.uos.de`
+* Erreichen der ```vm620.rz.uos.de``` durch `ssh -l jdierker vm620.rz.uos.de` wobei jdierker mit der jeweiligen LDAP-Kennung der UOS ersetzt wird
