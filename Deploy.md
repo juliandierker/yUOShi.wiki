@@ -22,3 +22,10 @@
 * Führe die main.js aus mit `node main.js`
 
 > Kompatibilität: Achte darauf, dass die Node- und Meteorversion mit der des lokalem Builds übereinstimmt.
+
+### NGINX Config
+
+* Die NGINX Config liegt in `/etc/nginx/sites-enabled/yuoshi`
+* Überschreiben und testen der aktuellen nginx-config `sudo nginx -t`
+* Neustart von nginx `sudo service nginx restart` start stop analog
+* Es wurde sich an die [Guidelines](https://gist.github.com/LeCoupa/9877434)gehalten 
