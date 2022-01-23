@@ -25,5 +25,5 @@
 
 ### Studip Plugin
 
-*[Überblick](https://github.com/juliandierker/yUOShi/wiki/Studip-Plugin)
+* [Überblick](https://github.com/juliandierker/yUOShi/wiki/Studip-Plugin)
 
