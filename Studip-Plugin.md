@@ -1,0 +1,1 @@
+Das Plugin für Studip stellt das Backend der Plattform dar. Die Entwicklungsumgebung wird wie folgt aufgesetzt https://github.com/juliandierker/yuoshi-studip-plugin/blob/master/README.md
