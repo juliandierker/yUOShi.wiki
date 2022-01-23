@@ -1,5 +1,5 @@
 # yUOShi-Wiki
-[Home](https://github.com/juliandierker/yUOShi/Herzlich-willkommen-im-yuoshi-Projekt)
+[Home](https://github.com/juliandierker/yUOShi/wiki/Herzlich-willkommen-im-yuoshi-Projekt)
 ## 👨‍🎨 Design
 ### Current Mockups
 * [Global Mockup](https://github.com/juliandierker/yUOShi/wiki/Global-Mockup)
