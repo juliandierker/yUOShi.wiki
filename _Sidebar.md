@@ -14,9 +14,9 @@
 * [Testung Juli21](https://github.com/juliandierker/yUOShi/wiki/Testung-Juli-21)
 * [Mockuptestung HCI Juli21](https://github.com/juliandierker/yUOShi/wiki/Testung-HCI-Juli-21)
 
-### Entwickler*Innen Doku
+## Entwickler*Innen Doku
 
-## React-App
+### React-App
 
 * [Überblick](https://github.com/juliandierker/yUOShi/wiki/%C3%9Cberblick-Yuoshi)
 * [React App](https://github.com/juliandierker/yUOShi/wiki/React-App-Yuoshi)
