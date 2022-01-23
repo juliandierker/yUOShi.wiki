@@ -8,5 +8,6 @@
 
 * vm621.rz.uos.de (Stud.IP Testinstanz)
 * vm620.rz.uos.de (React App)
+zugänge sind für Sebastian Mau und Manuel Schwarz mittels der LDAP Kennung verfügbar.
 
 
