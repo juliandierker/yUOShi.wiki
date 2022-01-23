@@ -28,3 +28,6 @@
 * [Überblick](https://github.com/juliandierker/yUOShi/wiki/Studip-Plugin)
 * [Datenbank](https://github.com/juliandierker/yUOShi/wiki/Studip-Datenbank)
 * [Deploy](https://github.com/juliandierker/yUOShi/wiki/Studip-Deploy)
+
+### Adapter
+* 
