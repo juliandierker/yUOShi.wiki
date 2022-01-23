@@ -13,4 +13,4 @@
 > zugänge sind für Sebastian Mau und Manuel Schwarz mittels der UOS-LDAP Kennung verfügbar.
 
 ## Lizenzen
-* Alle Repos unterliegen der MIT Lizenz. In Streitfällen wird die Lizenz von Stud.IP verwendet.
+* Alle Repos unterliegen der [MIT LIZENZ](https://de.wikipedia.org/wiki/MIT-Lizenz). In Streitfällen wird die Lizenz von Stud.IP verwendet.
