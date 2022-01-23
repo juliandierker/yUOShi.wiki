@@ -30,4 +30,4 @@
 * [Deploy](https://github.com/juliandierker/yUOShi/wiki/Studip-Deploy)
 
 ### Adapter
-* 
+* [Überblick](https://github.com/juliandierker/yUOShi/wiki/Adapter-%C3%9Cberblick)
