@@ -21,3 +21,4 @@
 * [Überblick](https://github.com/juliandierker/yUOShi/wiki/%C3%9Cberblick-Yuoshi)
 * [React App](https://github.com/juliandierker/yUOShi/wiki/React-App-Yuoshi)
 * [Datenbank](https://github.com/juliandierker/yUOShi/wiki/Datenbank)
+* [Deploy] (https://github.com/juliandierker/yUOShi/wiki/Deploy)
