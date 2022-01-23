@@ -1,3 +1,9 @@
+Bau und Updates des Plugins:
+* Gehe in /yuoshi-studip-plugin und führe aus `make clean && yarn yarn link @xyng/yuoshi-backend-adapter-argonauts && yarn link @xyng/yuoshi-backend-adapter-argonauts && yarn link @xyng/yuoshi-backend-adapter && make`
+* die Schritte "make clean" "linkAll" und "make" können natürlich auch einzelnd ausgeführt werden
+
+
+
 > Der Testdeploy liegt auf `https://vm621.rz.uos.de`
 
 * Der Deploy erfolgt mittels Apache2 und die config liegt auf /etc/apache2/sites-enabled/yUOShi.conf
