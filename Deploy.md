@@ -28,4 +28,4 @@
 * Die NGINX Config liegt in `/etc/nginx/sites-enabled/yuoshi`
 * Überschreiben und testen der aktuellen nginx-config `sudo nginx -t`
 * Neustart von nginx `sudo service nginx restart` start stop analog
-* Es wurde sich an die [Guidelines](https://gist.github.com/LeCoupa/9877434)gehalten 
+* Es wurde sich an die [Guidelines](https://gist.github.com/LeCoupa/9877434) gehalten 
