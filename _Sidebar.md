@@ -16,4 +16,5 @@
 
 ### Entwickler*Innen Doku
 * [Überblick](https://github.com/juliandierker/yUOShi/wiki/%C3%9Cberblick-Yuoshi)
+* [Yuoshi-React-App] (https://github.com/juliandierker/yUOShi/wiki/React-App-Yuoshi)
 
