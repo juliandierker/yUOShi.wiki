@@ -1,0 +1,1 @@
+* Erreichen der ```vm620.rz.uos.de``` durch `ssh -l jdierker vm620.rz.uos.de`
