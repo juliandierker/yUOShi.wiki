@@ -7,7 +7,7 @@ Das detailierte Modell der Datenbank:
 [ER.pdf](https://github.com/juliandierker/yUOShi/files/7920569/ER.pdf)
 
 
-Eine PHP-Myadmin-Ansicht der Datenbanktabellen ist unter `https:vm621.rz.uos.de/phpmyadmin` studip|studip zu finden.
+Es gibt eine [PHP-MyAdmin-Ansicht](https:vm621.rz.uos.de/phpmyadmin)  studip|studip zu finden.
 
 
 
