@@ -12,3 +12,5 @@
 * vm620.rz.uos.de (React App)
 > zugänge sind für Sebastian Mau und Manuel Schwarz mittels der UOS-LDAP Kennung verfügbar.
 
+## Lizenzen
+* Alle Repos unterliegen der MIT Lizenz. Ein Streitfällen wird die Lizenz von Stud.IP verwendet.
