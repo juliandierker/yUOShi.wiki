@@ -16,7 +16,7 @@
 * Verschaffe dir die Rechte über den Build `chown -R yuoshi: .`
 * Gehe zu  /yuoshi/bundle/programs/server und führe `npm install --production` aus
 * Gebe den Port für NGINX frei `export PORT=8080`
-* Gebe die Settings frei mit export `SETTINGS={ "public": {}, "private": { "studip": { "url": "https://vm621.rz.uos.de", "apiPath": "/jsonapi.php/v1" }, "oAuth": { "studip": { "key": "2051600f3cb8662230c1ef0365537367060b9d9b2", "secret": "91c8e446c474106753ddd1023cfd3ecf" } } } } { "public": {}, "private": { "studip": { "url": "https://vm621.rz.uos.de", "apiPath": "/jsonapi.php/v1" }, "oAuth": { "studip": { "key": "2051600f3cb8662230c1ef0365537367060b9d9b2", "secret": "91c8e446c474106753ddd1023cfd3ecf" } } } }` wobei die Settings durch die jeweiligen Studip-Settings ersetzt werden
+* Gebe die Settings frei mit `export SETTINGS="{ "public": {}, "private": { "studip": { "url": "https://vm621.rz.uos.de", "apiPath": "/jsonapi.php/v1" }, "oAuth": { "studip": { "key": "2051600f3cb8662230c1ef0365537367060b9d9b2", "secret": "91c8e446c474106753ddd1023cfd3ecf" } } } } { "public": {}, "private": { "studip": { "url": "https://vm621.rz.uos.de", "apiPath": "/jsonapi.php/v1" }, "oAuth": { "studip": { "key": "2051600f3cb8662230c1ef0365537367060b9d9b2", "secret": "91c8e446c474106753ddd1023cfd3ecf" } } } }"` wobei die Settings durch die jeweiligen Studip-Settings ersetzt werden
 * Teile die mongourl mit `export MONGO_URL=mongodb://yuoshi:password@localhost:27017/yuoshi`
 * Teile die rooturl mit `export ROOT_URL=http://vm620.rz.uos.de`
 * Führe die main.js aus mit `node main.js`
