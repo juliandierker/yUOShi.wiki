@@ -15,6 +15,8 @@
 * Entpacke den Build `tar xzf ~/yUOShi.tar.gz`
 * Verschaffe dir die Rechte über den Build `chown -R yuoshi: .`
 * Gehe zu  /yuoshi/bundle/programs/server und führe `npm install --production` aus
+* Teile node.js durch die export-befehle die build-konfiguration mit
+
 * Gebe den Port für NGINX frei `export PORT=8080`
 * Gebe die Settings frei mit `export SETTINGS="{
   "public": {},
@@ -31,7 +33,8 @@
     }
   }
 }"` wobei die Settings durch die jeweiligen Studip-Settings ersetzt werden (siehe Konfiguration von Stud.IP)
-* Teile die mongourl mit `export MONGO_URL=mongodb://yuoshi:password@localhost:27017/yuoshi`
+
+* Teile die mongourl mit `export MONGO_URL=mongodb://localhost:27017/yuoshi`
 * Teile die rooturl mit `export ROOT_URL=http://vm620.rz.uos.de`
 * Führe die main.js aus mit `node main.js`
 
