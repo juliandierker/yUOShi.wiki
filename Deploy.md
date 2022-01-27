@@ -30,7 +30,7 @@
       }
     }
   }
-}"` wobei die Settings durch die jeweiligen Studip-Settings ersetzt werden
+}"` wobei die Settings durch die jeweiligen Studip-Settings ersetzt werden (siehe Konfiguration von Stud.IP)
 * Teile die mongourl mit `export MONGO_URL=mongodb://yuoshi:password@localhost:27017/yuoshi`
 * Teile die rooturl mit `export ROOT_URL=http://vm620.rz.uos.de`
 * Führe die main.js aus mit `node main.js`
@@ -43,3 +43,12 @@
 * Überschreiben und testen der aktuellen nginx-config `sudo nginx -t`
 * Neustart von nginx `sudo service nginx restart` start stop analog
 * Es wurde sich an die [Guidelines](https://gist.github.com/LeCoupa/9877434) gehalten 
+
+### Konfiguration von Stud.IP
+
+> In Studip muss die Yuoshi-Applikation angemeldet sein
+
+* Einloggen als root oder admin in die studip-instanz
+* Navigiere zu Admin->System->API
+* Registriere die yuoshi app um secret und key für die yuoshi-my-settings zu erzeugen
+> Die Callback Url muss die richtige https-url von yuoshi sein, damit der redirect beim login gefeuert wird
