@@ -1,7 +1,11 @@
-Bau und Updates des Plugins:
+### Bau und Updates des Plugins:
+*** Falls keine lokalen Veränderungen am Backend-Adapter vorgenommen wurden braucht dieser nicht erneut verlinkt werden: Es reicht dann:**
+* `make clean` `yarn` & `make`
+* heraus kommt das Plugin-Zip-File, womit in Studip das Plugin installiert wird
+
+** Falls lokale Änderungen am Adapter vorgenommen wurden:**
 * Gehe in /yuoshi-studip-plugin und führe aus `make clean && yarn yarn link @xyng/yuoshi-backend-adapter-argonauts && yarn link @xyng/yuoshi-backend-adapter-argonauts && yarn link @xyng/yuoshi-backend-adapter && make`
 * die Schritte "make clean" "linkAll" und "make" können natürlich auch einzelnd ausgeführt werden
-
 
 
 > Der Testdeploy liegt auf `https://vm621.rz.uos.de`
